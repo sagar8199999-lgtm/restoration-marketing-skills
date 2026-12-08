@@ -1,9 +1,9 @@
 # Schema Templates (JSON-LD)
 
-Replace bracketed values. Remove fields you can't fill truthfully.
+Replace `[bracketed]` values (and `{tokens}` from profile.md). Remove fields you can't fill truthfully. Blocks are HTML: the JSON inside `<script type="application/ld+json">` is what validators check.
 
 ## Organization + Person + WebSite (homepage)
-```json
+```html
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,8 +40,8 @@ Replace bracketed values. Remove fields you can't fill truthfully.
 </script>
 ```
 
-## Service
-```json
+## Service (agency)
+```html
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,7 +58,7 @@ Replace bracketed values. Remove fields you can't fill truthfully.
 ```
 
 ## BlogPosting
-```json
+```html
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -76,7 +76,7 @@ Replace bracketed values. Remove fields you can't fill truthfully.
 ```
 
 ## FAQPage (only for FAQs visible on the page)
-```json
+```html
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -93,11 +93,12 @@ Replace bracketed values. Remove fields you can't fill truthfully.
 ```
 
 ## LocalBusiness (restoration contractors)
-```json
+```html
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
+  "@id": "https://[site]/#business",
   "name": "[Company name]",
   "url": "[https://example.com/]",
   "telephone": "[+1-555-555-5555]",
@@ -110,3 +111,19 @@ Replace bracketed values. Remove fields you can't fill truthfully.
 </script>
 ```
 Name, address and phone must match the Google Business Profile exactly. Use areaServed (and omit address) for service-area businesses that hide their address.
+
+## Service (contractor)
+```html
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "[Water damage restoration in City]",
+  "serviceType": "[Water damage restoration]",
+  "provider": { "@id": "https://[site]/#business" },
+  "areaServed": { "@type": "City", "name": "[City, ST]" },
+  "url": "[PAGE URL]"
+}
+</script>
+```
+Put the LocalBusiness, Service and FAQPage in one `@graph` array on the page when they appear together.

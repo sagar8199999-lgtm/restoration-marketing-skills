@@ -10,7 +10,7 @@
 7. Mine Reddit / Facebook restoration-owner groups for the exact words owners use (pain points: shared leads, Angi/HomeAdvisor, LSA disputes, agency contracts).
 
 ## Competitor analysis without paid tools
-- Google the target keyword; open the top 5 organic results and top 3 map-pack agencies.
+- Google the target keyword; open the top 5 organic results and top 3 map-pack businesses.
 - For each: title, H1, H2 outline, word count (paste into a counter), schema (view source → search "ld+json"), CTAs, offer, proof used, date updated.
 - Use `site:competitor.com` to count indexed pages and see their content structure.
 - Find their content gaps: questions in PAA that none of them answer well.
@@ -28,7 +28,7 @@
 - `site:{your-site}` to spot index bloat or missing pages.
 
 ## AI search visibility (GEO/AEO) check — free
-- Ask ChatGPT (free), Perplexity, Gemini and Google AI Overviews the target questions ("best SEO company for water damage restoration", "how do restoration companies get more leads"). Record whether {your-site} is cited and who is. Repeat monthly to track.
+- Ask ChatGPT (free), Perplexity, Gemini and Google AI Overviews the target questions (agency: "best SEO company for water damage restoration"; contractor: "best water damage company in {city}", "who to call for a burst pipe in {city}"). Record whether {your-site} is cited and who is. Repeat monthly to track.
 
 ## Tracking sheet
 Keep a simple sheet: keyword · intent · volume source/range · current position (GSC) · target URL · AI cited? (Y/N) · last checked.

@@ -48,7 +48,7 @@ Older versions:
 
 **Manual**: copy `skills/*` into `~/.claude/skills/` and `agents/*` into `~/.claude/agents/`.
 
-Then say: **"Set up my company"** and the Company Profile skill will interview you and fill in `skills/company-profile/references/profile.md`.
+Then say: **"Set up my company"** and the Company Profile skill will interview you and save your profile to `./marketing/profile.md` in your project, so it survives plugin updates.
 
 ## Structure
 ```

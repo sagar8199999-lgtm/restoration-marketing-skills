@@ -6,8 +6,8 @@
 3. What we do: inspection, extraction, drying/monitoring, repairs; certifications (real only)
 4. Insurance: how claims work with you, direct billing if true
 5. Service area: neighborhoods/cities served, local issues (storms, old pipes, basements)
-6. Real job photos, real reviews (with permission)
-7. FAQ (cost, time to dry, mold risk, insurance)
+6. Real job photos, real reviews (with permission). If none supplied, insert `[PROOF NEEDED]` and mark the section "remove before publish if still empty".
+7. FAQ (cost, time to dry, mold risk, insurance). On cost: explain the factors; quote third-party ranges only with source and year; never state the company's prices unless the user supplies them.
 8. CTA — call now / request service
 
 ## Agency service page (e.g., "Water Damage Restoration SEO")

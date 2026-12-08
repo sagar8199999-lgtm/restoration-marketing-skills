@@ -25,26 +25,27 @@ Ask once (then remember for the session): What runs the site — WordPress (whic
 - Semantic HTML: one H1, logical H2/H3, alt text on every image, descriptive link text.
 - Performance: compress images (WebP, <150 KB hero), lazy-load below-fold images, no heavy sliders, minimal third-party scripts. Target LCP <2.5s, CLS <0.1, INP <200ms on PageSpeed Insights mobile.
 - Accessibility: WCAG AA contrast, labeled form fields, focus states.
-- Forms ask only what's needed (name, company, email, city/market, website).
+- Forms ask only what's needed. Agency: name, company, email, city/market, website. Contractor: name, phone, ZIP/address, type of loss, "is water still coming in?".
 - Every page: unique title + meta, canonical, Open Graph tags, internal links per the brief.
 
 ## Conversion (CRO) pass — run on every money page
-- **5-second test:** can a restoration owner tell what we do, for whom, and what to do next above the fold?
-- One primary CTA per page (from profile.md), repeated after each major section; secondary CTA is softer (teardown video).
+- **5-second test:** can the audience in profile.md tell what you do, for whom, and what to do next above the fold? (Contractor: tap-to-call phone visible without scrolling.)
+- One primary CTA per page (from profile.md), repeated after each major section; secondary CTA is softer (agency: teardown video; contractor: request service).
 - Objection handling near the CTA: the differentiators from profile.md, plus "what happens next".
-- Proof near the CTA (real only; `[PROOF NEEDED]` otherwise). Show the founder's face/name — people buy from people.
-- Forms: ≤5 fields, clear button text (e.g., "Get my free audit"), thank-you page with next step + calendar link.
+- Proof near the CTA (real only; `[PROOF NEEDED]` otherwise). Show real faces: the founder (agency) or the crew and trucks (contractor).
+- Forms: ≤5 fields, clear button text (agency: "Get my free audit"; contractor: "Request service"), thank-you page with the real next step (agency: calendar link; contractor: "we'll call you within X minutes" only if true).
 - Friction killers: sticky mobile CTA, fast load, no pop-ups on mobile entry.
 - Measure: GA4/Search Console + form submissions; propose one A/B idea per page with hypothesis and success metric.
 
 ## Schema (JSON-LD)
 Use `references/schema-templates.md`. Typical mapping:
 - Home/About → Organization + Person ({your name}) + WebSite
-- Service pages → Service (provider = Organization, areaServed = United States)
+- Agency service pages → Service (provider = Organization, areaServed = United States)
+- **Contractor** home and service × city pages → HomeAndConstructionBusiness (LocalBusiness, with `@id`) + Service (contractor template: provider = the business `@id`, areaServed = city) + FAQPage
 - Blog posts → Article/BlogPosting with author Person, datePublished, dateModified
-- FAQ sections → FAQPage (only for visible on-page FAQs)
+- FAQ sections → FAQPage (only for visible on-page FAQs). Since Aug 2023 Google shows FAQ rich results only for well-known government and health sites; FAQPage still helps machines and AI read the Q&A, but don't promise FAQ snippets.
 - Free tool pages → SoftwareApplication / WebApplication
-Never add Review/AggregateRating schema without real, on-page reviews. Validate every block with Google's Rich Results Test and validator.schema.org (browser) and include the result in the hand-off.
+Never add Review/AggregateRating schema without real, on-page reviews. Validate every block with Google's Rich Results Test and validator.schema.org (browser) and include the result in the hand-off. With no browser: run a JSON syntax check (e.g., `python -m json.tool`) and list the Rich Results Test as a pending step.
 
 ## Technical SEO fixes
 Check via free tools (see seo-strategist free toolkit): indexing in Search Console, sitemap.xml submitted, robots.txt not blocking key paths, 301s for changed URLs, no orphan pages, HTTPS everywhere, no duplicate titles. Report as Critical / High / Nice-to-have with exact fix steps.

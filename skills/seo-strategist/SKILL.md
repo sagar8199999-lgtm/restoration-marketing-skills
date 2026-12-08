@@ -32,6 +32,7 @@ Assume no paid SEO subscriptions. Never recommend buying a tool as the solution;
 4. **Google Trends, Google autocomplete, People Also Ask, Reddit (r/restoration, r/smallbusiness), AnswerThePublic free searches** — demand and question mining.
 5. **PageSpeed Insights, Rich Results Test, Schema Validator, Bing Webmaster Tools, Google Business Profile Insights** — technical and local checks.
 6. Free tiers (Ubersuggest 3 searches/day, Ahrefs Webmaster Tools for own site, Moz free bar) only as a light cross-check.
+**No browser?** Use web-search results plus mining competitor FAQs and H2s; label People Also Ask, map pack and AI Overview as "not observed — verify in browser". If you can't pull a full top 10 for each query, mark clusters "provisional".
 Volume without a data source = "unverified estimate". Rank by intent and SERP evidence when volume is unknown — bottom-funnel low-volume terms often win for this niche.
 
 ## Deliverables
@@ -41,7 +42,7 @@ Volume without a data source = "unverified estimate". Rank by intent and SERP ev
 - Recommended title tag (≤60 chars), meta description (≤155 chars), URL slug, H1
 - H2/H3 outline with what each section must answer
 - Questions to answer verbatim for AEO (from PAA, Reddit, AI answers)
-- Entities to mention (LSA, GBP, IICRC, Xactimate, map pack, etc.)
+- Entities to mention. Agency: LSA, GBP, map pack, Xactimate. Contractor: IICRC S500/S520, EPA mold guidance, water damage categories, insurance adjuster, local neighborhoods and landmarks.
 - Internal links (to service + industry pages, the CTA pages from profile.md) and 2–3 authoritative external sources
 - Schema type(s) to add (hand to `web-developer`)
 - Word-count range based on top-ranking pages, not a fixed number

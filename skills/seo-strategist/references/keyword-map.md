@@ -45,7 +45,14 @@ Starting points only. Validate with Keyword Planner / Search Console (see free-t
 ## Modifiers
 City/state ("water damage marketing Dallas"), industry (water/fire/mold/storm/commercial), comparison ("vs", "alternatives", "reviews"), cost ("cost", "pricing").
 
-## Intent → page type
+## Intent → page type (contractor)
+| Intent | Page type | CTA |
+|---|---|---|
+| Emergency ("water damage restoration {city}") | Service × city page | Primary (call) |
+| Cost / insurance research | Guide | Secondary (request service) |
+| Property manager / commercial | Commercial page | Secondary |
+
+## Intent → page type (agency)
 | Intent | Page type | CTA |
 |---|---|---|
 | Hire/compare agency | Service page, comparison page | Primary CTA from profile |
