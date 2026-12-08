@@ -34,7 +34,11 @@ It combines the strongest patterns from popular open-source marketing and SEO sk
 
 ## Install
 
-**Claude Code**
+**Claude Code** (one step, v2.1.275+)
+```
+/plugin install restoration-marketing-skills --marketplace sagar8199999-lgtm/restoration-marketing-skills
+```
+Older versions:
 ```
 /plugin marketplace add sagar8199999-lgtm/restoration-marketing-skills
 /plugin install restoration-marketing-skills
