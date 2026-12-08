@@ -1,0 +1,15 @@
+{
+  "name": "restoration-marketing-skills",
+  "owner": {
+    "name": "Restoration SEO Company",
+    "url": "https://restorationseocompany.com/"
+  },
+  "plugins": [
+    {
+      "name": "restoration-marketing-skills",
+      "source": "./",
+      "description": "A complete AI marketing team for restoration companies and restoration marketing agencies.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "restoration-marketing-skills",
+  "version": "1.0.0",
+  "description": "A complete AI marketing team for restoration companies and restoration marketing agencies: SEO, AI search (GEO), link building, content, web dev, design, prospecting, 1:1 email, and an independent publishing reviewer. Free tools only.",
+  "author": {
+    "name": "Restoration SEO Company",
+    "url": "https://restorationseocompany.com/"
+  },
+  "homepage": "https://restorationseocompany.com/",
+  "license": "MIT",
+  "keywords": ["restoration", "water-damage", "seo", "local-seo", "geo", "link-building", "marketing", "claude-skills"]
+}
