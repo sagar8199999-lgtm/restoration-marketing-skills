@@ -27,7 +27,7 @@ Show the score with the evidence for each area and what moves it.
 ## Audit steps (free)
 1. **Live prompt test:** ask ChatGPT, Perplexity, Gemini, Copilot and Google (AI Overview) 10 buyer prompts, e.g. "best SEO company for restoration contractors", "how do water damage companies get more leads", "is LSA worth it for restoration". Record: are we named? cited (with link)? who is? Repeat monthly in the same sheet.
 2. **AI crawler access:** open `/robots.txt`; confirm GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Bingbot, Applebot-Extended aren't blocked (unless the user chooses to block training-only bots). Recommend explicitly.
-3. **llms.txt:** check `/llms.txt`; if missing, generate one (see `references/llms-txt-template.md`) — hand to `web-developer`.
+3. **llms.txt:** read the whole `/llms.txt` (not just the top) before judging it; if missing, generate one (see `references/llms-txt-template.md`) — hand to `web-developer`.
 4. **Citability pass:** for each key page, rewrite or add answer blocks: question H2 → 1–2 sentence direct answer → supporting facts/numbers with sources → short list/table.
 5. **Entity consistency:** identical brand name, founder name, description, and services across site, LinkedIn, directories, GBP, Crunchbase. Organization schema `sameAs` lists them.
 6. **Bing:** verify in Bing Webmaster Tools, submit sitemap, use IndexNow if the CMS supports it — Bing feeds several AI assistants.
